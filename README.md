@@ -96,4 +96,4 @@ Copy `backend/config.yaml.example` to `backend/config.yaml` and set:
 
 ## License
 
-See [LICENSE](LICENSE) for terms. Non-commercial use only.
+Custom source-available license with strict Claude/Anthropic exclusion. See [LICENSE](LICENSE). Existing commercial-use restrictions, prior grants, and third-party terms remain unchanged. Non-commercial use only.
